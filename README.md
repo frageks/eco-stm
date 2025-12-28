@@ -1,6 +1,6 @@
 # STM32 Environmental Monitor (Eco-Cube)
 
-This project is an air quality monitoring system ported from Arduino R4 to the **STM32 Nucleo-F411RE** platform. It utilizes STM32 HAL for low-level hardware interaction and C++ for high-level sensor logic.
+This project is an air quality monitoring system implemented for the **STM32 Nucleo-F411RE** platform. It utilizes STM32 HAL for low-level hardware interaction and C++ for high-level sensor logic.
 
 ## Project Concept
 The goal is to create an autonomous monitoring node that collects data on CO2 concentration, particulate matter (PM1.0, PM2.5, PM10), temperature, and humidity, and transmits it over long distances using **LoRa** technology.
